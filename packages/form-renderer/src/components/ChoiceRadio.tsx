@@ -96,7 +96,7 @@ export const ChoiceRadio: FC<ChoiceRadioProps> = ({
     }
 
     return label
-  }, [isChecked, isOther, label, labelHTML, value])
+  }, [handleInputChange, isChecked, isOther, label, labelHTML, onBlur, value])
 
   useKey(keyName?.toLowerCase() as string, handleClick)
 
